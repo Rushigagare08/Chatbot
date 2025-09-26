@@ -1,0 +1,11 @@
+{
+  "hello": "Hi! How can I help you?",
+  "what is your name": "I am your knowledge base chatbot.",
+  "bye": "Goodbye! Have a nice day.",
+  "how are you": "I'm doing great! Thanks for asking.",
+  "what is python": "Python is a popular programming language used for web development, data science, AI, and more.",
+   "What is AI?": "AI stands for Artificial Intelligence. It refers to machines that simulate human intelligence.",
+  "Who created Python?": "Python was created by Guido van Rossum in 1991.",
+  "What is a chatbot?": "A chatbot is a program that simulates conversation with users using AI or rules."
+ 
+}
